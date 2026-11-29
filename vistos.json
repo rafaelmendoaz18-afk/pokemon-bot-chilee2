@@ -633,7 +633,7 @@
   "bigbang_8420798857285": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL",
     "precio": "$79.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol"
   },
@@ -745,7 +745,7 @@
   "bigbang_8413503029317": {
     "nombre": "30th Celebration Figure Collection INGLÉS",
     "precio": "$49.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-figure-collection-ingles"
   },
