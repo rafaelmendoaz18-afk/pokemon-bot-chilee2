@@ -101,7 +101,7 @@
   "bigbang_8358158893125": {
     "nombre": "Team Rocket's Mewtwo ex League Battle Deck ESPAÑOL",
     "precio": "$23.790",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/team-rockets-mewtwo-ex-league-battle-deck-espanol"
   },
@@ -199,7 +199,7 @@
   "bigbang_8358158172229": {
     "nombre": "Mega Charizard Tin (2026) ESPAÑOL",
     "precio": "$22.590",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-charizard-tin-2026-espanol"
   },
