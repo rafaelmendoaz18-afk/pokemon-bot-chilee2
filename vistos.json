@@ -619,7 +619,7 @@
   "bigbang_8415985795141": {
     "nombre": "Mega Kangaskhan ex Box ESPAÑOL",
     "precio": "$23.190",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-kangaskhan-ex-box-espanol"
   },
@@ -689,7 +689,7 @@
   "bigbang_7793243324485": {
     "nombre": "SV 10.5 Black Bolt - Tech Sticker Collection ESPAÑOL",
     "precio": "$16.190",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv-10-5-black-bolt-tech-sticker-collection-espanol"
   },
@@ -752,7 +752,7 @@
   "bigbang_8451527639109": {
     "nombre": "Journey Together Sleeved Booster ESPAÑOL",
     "precio": "$3.290",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/journey-together-sleeved-booster-espanol"
   },
