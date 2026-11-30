@@ -528,7 +528,7 @@
   "bigbang_8413113385029": {
     "nombre": "Prismatic Evolutions - Super Premium Collection INGLÉS",
     "precio": "$140.090",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/prismatic-evolutions-super-premium-collection-ingles"
   },
@@ -675,7 +675,7 @@
   "bigbang_8424391114821": {
     "nombre": "30th Celebration Ultra Premium Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$279.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-ingles"
   },
@@ -745,7 +745,7 @@
   "bigbang_8413503029317": {
     "nombre": "30th Celebration Figure Collection INGLÉS",
     "precio": "$49.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-figure-collection-ingles"
   },
@@ -857,7 +857,7 @@
   "bigbang_8413502898245": {
     "nombre": "30th Celebration Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-poster-collection-ingles"
   },
