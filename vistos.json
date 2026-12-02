@@ -61,7 +61,7 @@
   },
   "bigbang_8278827565125": {
     "disponible": true,
-    "precio": "$27.290"
+    "precio": "$21.000"
   },
   "bigbang_8278834905157": {
     "disponible": false,
@@ -199,7 +199,7 @@
   "bigbang_8358158172229": {
     "nombre": "Mega Charizard Tin (2026) ESPAÑOL",
     "precio": "$22.590",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-charizard-tin-2026-espanol"
   },
@@ -262,14 +262,14 @@
   "bigbang_8358157254725": {
     "nombre": "Chaos Rising Elite Trainer Box INGLÉS",
     "precio": "$59.590",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-elite-trainer-box-ingles"
   },
   "bigbang_8358157221957": {
     "nombre": "Chaos Rising Elite Trainer Box ESPAÑOL",
     "precio": "$49.590",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-elite-trainer-box-espanol"
   },
@@ -296,7 +296,7 @@
   },
   "bigbang_8358156730437": {
     "nombre": "Perfect Order Elite Trainer Box INGLÉS",
-    "precio": "$52.490",
+    "precio": "$45.000",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-elite-trainer-box-ingles"
@@ -450,8 +450,8 @@
   },
   "bigbang_8358155845701": {
     "nombre": "30th Celebration Booster Bundle ESPAÑOL",
-    "precio": "$43.990",
-    "disponible": false,
+    "precio": "$37.390",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-booster-bundle-espanol"
   },
@@ -528,7 +528,7 @@
   "bigbang_8413113385029": {
     "nombre": "Prismatic Evolutions - Super Premium Collection INGLÉS",
     "precio": "$140.090",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/prismatic-evolutions-super-premium-collection-ingles"
   },
@@ -675,14 +675,14 @@
   "bigbang_8424391114821": {
     "nombre": "30th Celebration Ultra Premium Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$279.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-ingles"
   },
   "bigbang_7879335018565": {
     "nombre": "Mega Charizard X ex Ultra Premium Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$135.000",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-charizard-x-ex-ultra-premium-collection-ingles"
   },
@@ -849,15 +849,15 @@
   },
   "bigbang_8413502996549": {
     "nombre": "30th Celebration Ditto Premium Collection INGLÉS",
-    "precio": "$99.000",
-    "disponible": false,
+    "precio": "$59.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ditto-premium-collection-ingles"
   },
   "bigbang_8413502898245": {
     "nombre": "30th Celebration Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-poster-collection-ingles"
   },
@@ -888,5 +888,61 @@
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/world-championships-deck-2024-ingles"
+  },
+  "bigbang_8475984822341": {
+    "nombre": "Shrouded Fable 3-Pack Blister INGLÉS",
+    "precio": "$5.000",
+    "disponible": false,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/shrouded-fable-3-pack-blister-ingles"
+  },
+  "bigbang_8475984592965": {
+    "nombre": "Destined Rivals Sleeved Booster ESPAÑOL",
+    "precio": "$4.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/destined-rivals-sleeved-booster-espanol"
+  },
+  "bigbang_8475984527429": {
+    "nombre": "Collector Chest Fall 2024 ESPAÑOL – SEGUNDA SELECCIÓN",
+    "precio": "$16.000",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/collector-chest-fall-2024-espanol"
+  },
+  "bigbang_8475984429125": {
+    "nombre": "Team Rocket's Mewtwo ex League Battle Deck INGLÉS",
+    "precio": "$28.690",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/team-rockets-mewtwo-ex-league-battle-deck-ingles"
+  },
+  "bigbang_8475982856261": {
+    "nombre": "Mega Battle Deck Gengar ex / Diancie ex ESPAÑOL – SEGUNDA SELECCIÓN",
+    "precio": "$35.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/mega-battle-deck-gengar-ex-diancie-ex-espanol"
+  },
+  "bigbang_8475975942213": {
+    "nombre": "Phantasmal Flames Elite Trainer Box ESPAÑOL",
+    "precio": "$44.000",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/phantasmal-flames-elite-trainer-box-espanol"
+  },
+  "bigbang_8413502865477": {
+    "nombre": "Collector Chest (Q4 2025) INGLÉS – SEGUNDA SELECCIÓN",
+    "precio": "$21.000",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/collector-chest-q4-2025-ingles"
+  },
+  "bigbang_8358156140613": {
+    "nombre": "Ascended Heroes Mini Tin INGLÉS",
+    "precio": "$15.990",
+    "disponible": false,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/ascended-heroes-mini-tin-ingles"
   }
 }
