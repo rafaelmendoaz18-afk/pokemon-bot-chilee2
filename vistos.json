@@ -682,7 +682,7 @@
   "bigbang_7879335018565": {
     "nombre": "Mega Charizard X ex Ultra Premium Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$135.000",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-charizard-x-ex-ultra-premium-collection-ingles"
   },
@@ -758,7 +758,7 @@
   },
   "bigbang_8452600627269": {
     "nombre": "Mega Latias ex Box ESPAÑOL",
-    "precio": "$35.990",
+    "precio": "$19.000",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-latias-ex-box-espanol"
@@ -944,5 +944,19 @@
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/ascended-heroes-mini-tin-ingles"
+  },
+  "bigbang_8483472539717": {
+    "nombre": "30th Celebration Binder Collection INGLÉS – SEGUNDA SELECCIÓN",
+    "precio": "$42.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-binder-collection-ingles-segunda-seleccion"
+  },
+  "bigbang_8483472441413": {
+    "nombre": "30th Celebration Binder Collection ESPAÑOL – SEGUNDA SELECCIÓN",
+    "precio": "$42.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-binder-collection-espanol-segunda-seleccion"
   }
 }
