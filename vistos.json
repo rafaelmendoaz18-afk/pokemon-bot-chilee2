@@ -94,7 +94,7 @@
   "bigbang_8358158925893": {
     "nombre": "World Championships Deck (2025) INGLÉS",
     "precio": "$12.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/world-championships-deck-2025-ingles"
   },
@@ -640,7 +640,7 @@
   "bigbang_8434023432261": {
     "nombre": "SV10.5 Black Bolt & White Flare - Unova Poster Collection INGLÉS",
     "precio": "$31.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv10-5-black-bolt-white-flare-unova-poster-collection-ingles"
   },
