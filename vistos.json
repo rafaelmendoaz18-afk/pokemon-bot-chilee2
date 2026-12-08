@@ -1,6 +1,6 @@
 {
   "bigbang_7515038613573": {
-    "disponible": true,
+    "disponible": false,
     "precio": "$40.990"
   },
   "bigbang_7727697166405": {
@@ -60,7 +60,7 @@
     "precio": "$34.990"
   },
   "bigbang_8278827565125": {
-    "disponible": true,
+    "disponible": false,
     "precio": "$21.000"
   },
   "bigbang_8278834905157": {
@@ -297,7 +297,7 @@
   "bigbang_8358156730437": {
     "nombre": "Perfect Order Elite Trainer Box INGLÉS",
     "precio": "$45.000",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-elite-trainer-box-ingles"
   },
@@ -857,7 +857,7 @@
   "bigbang_8413502898245": {
     "nombre": "30th Celebration Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-poster-collection-ingles"
   },
@@ -926,8 +926,8 @@
   },
   "bigbang_8475975942213": {
     "nombre": "Phantasmal Flames Elite Trainer Box ESPAÑOL",
-    "precio": "$44.500",
-    "disponible": true,
+    "precio": "$72.990",
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/phantasmal-flames-elite-trainer-box-espanol"
   },
