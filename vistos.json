@@ -626,14 +626,14 @@
   "bigbang_8420892180549": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL – Segunda Selección",
     "precio": "$74.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol-segunda-seleccion"
   },
   "bigbang_8420798857285": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL",
     "precio": "$79.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol"
   },
@@ -958,5 +958,26 @@
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-binder-collection-espanol-segunda-seleccion"
+  },
+  "bigbang_8475982757957": {
+    "nombre": "First Partner Illustration Collection (Q2 2026) INGLÉS",
+    "precio": "$24.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/first-partner-illustration-collection-q2-2026-ingles"
+  },
+  "bigbang_8475982692421": {
+    "nombre": "ME01 Mini Portfolio (Q3 2025) INGLÉS",
+    "precio": "$4.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/me01-mini-portfolio-q3-2025-ingles"
+  },
+  "bigbang_8475981447237": {
+    "nombre": "Phantasmal Flames Booster INGLÉS",
+    "precio": "$4.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/phantasmal-flames-booster-ingles"
   }
 }
