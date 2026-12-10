@@ -317,15 +317,15 @@
   },
   "bigbang_8358156599365": {
     "nombre": "Perfect Order 3-Pack Blister INGLÉS",
-    "precio": "$18.990",
+    "precio": "$15.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-3-pack-blister-ingles"
   },
   "bigbang_8358156337221": {
     "nombre": "Perfect Order 3-Pack Blister ESPAÑOL",
-    "precio": "$11.390",
-    "disponible": false,
+    "precio": "$14.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-3-pack-blister-espanol"
   },
@@ -979,5 +979,12 @@
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/phantasmal-flames-booster-ingles"
+  },
+  "bigbang_8509917265989": {
+    "nombre": "Shrouded Fable Elite Trainer Box (2024) INGLÉS",
+    "precio": "$70.000",
+    "disponible": false,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/shrouded-fable-elite-trainer-box-ingles"
   }
 }
