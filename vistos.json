@@ -317,14 +317,14 @@
   },
   "bigbang_8358156599365": {
     "nombre": "Perfect Order 3-Pack Blister INGLÉS",
-    "precio": "$15.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-3-pack-blister-ingles"
   },
   "bigbang_8358156337221": {
     "nombre": "Perfect Order 3-Pack Blister ESPAÑOL",
-    "precio": "$14.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-3-pack-blister-espanol"
@@ -346,7 +346,7 @@
   "bigbang_8358156238917": {
     "nombre": "Lumiose City Mini Tin INGLÉS",
     "precio": "$12.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/lumiose-city-mini-tin-ingles"
   },
@@ -507,7 +507,7 @@
   "bigbang_8358155911237": {
     "nombre": "30th Celebration Elite Trainer Box INGLÉS",
     "precio": "$99.000",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles"
   },
@@ -745,7 +745,7 @@
   "bigbang_8413503029317": {
     "nombre": "30th Celebration Figure Collection INGLÉS",
     "precio": "$49.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-figure-collection-ingles"
   },
@@ -969,7 +969,7 @@
   "bigbang_8475982692421": {
     "nombre": "ME01 Mini Portfolio (Q3 2025) INGLÉS",
     "precio": "$4.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/me01-mini-portfolio-q3-2025-ingles"
   },
