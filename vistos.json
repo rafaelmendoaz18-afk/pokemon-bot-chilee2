@@ -177,7 +177,7 @@
   },
   "bigbang_8358158237765": {
     "nombre": "Mega Lucario ex League Battle Deck ESPAÑOL",
-    "precio": "$41.990",
+    "precio": "$21.000",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-espanol"
@@ -611,7 +611,7 @@
   },
   "bigbang_8415986155589": {
     "nombre": "Mega Lucario ex League Battle Deck INGLÉS",
-    "precio": "$41.990",
+    "precio": "$21.000",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-ingles"
@@ -885,7 +885,7 @@
   "bigbang_8358155583557": {
     "nombre": "World Championships Deck 2024 INGLÉS",
     "precio": "$7.500",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/world-championships-deck-2024-ingles"
   },
