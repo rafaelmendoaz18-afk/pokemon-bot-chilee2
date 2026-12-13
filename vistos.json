@@ -528,7 +528,7 @@
   "bigbang_8413113385029": {
     "nombre": "Prismatic Evolutions - Super Premium Collection INGLÉS",
     "precio": "$174.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/prismatic-evolutions-super-premium-collection-ingles"
   },
@@ -948,7 +948,7 @@
   "bigbang_8483472539717": {
     "nombre": "30th Celebration Binder Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$42.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-binder-collection-ingles-segunda-seleccion"
   },
