@@ -37,7 +37,7 @@
   },
   "bigbang_7978848124997": {
     "disponible": true,
-    "precio": "$15.790"
+    "precio": "$13.790"
   },
   "bigbang_8237164068933": {
     "disponible": false,
@@ -528,7 +528,7 @@
   "bigbang_8413113385029": {
     "nombre": "Prismatic Evolutions - Super Premium Collection INGLÉS",
     "precio": "$174.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/prismatic-evolutions-super-premium-collection-ingles"
   },
@@ -626,7 +626,7 @@
   "bigbang_8420892180549": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL – Segunda Selección",
     "precio": "$74.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol-segunda-seleccion"
   },
@@ -675,7 +675,7 @@
   "bigbang_8424391114821": {
     "nombre": "30th Celebration Ultra Premium Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$279.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-ingles"
   },
@@ -926,7 +926,7 @@
   },
   "bigbang_8475975942213": {
     "nombre": "Phantasmal Flames Elite Trainer Box ESPAÑOL",
-    "precio": "$72.990",
+    "precio": "$45.000",
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/phantasmal-flames-elite-trainer-box-espanol"
