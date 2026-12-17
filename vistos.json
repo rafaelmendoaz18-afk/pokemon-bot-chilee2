@@ -507,7 +507,7 @@
   "bigbang_8358155911237": {
     "nombre": "30th Celebration Elite Trainer Box INGLÉS",
     "precio": "$99.000",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles"
   },
@@ -675,7 +675,7 @@
   "bigbang_8424391114821": {
     "nombre": "30th Celebration Ultra Premium Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$279.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-ingles"
   },
@@ -745,7 +745,7 @@
   "bigbang_8413503029317": {
     "nombre": "30th Celebration Figure Collection INGLÉS",
     "precio": "$49.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-figure-collection-ingles"
   },
@@ -920,7 +920,7 @@
   "bigbang_8475982856261": {
     "nombre": "Mega Battle Deck Gengar ex / Diancie ex ESPAÑOL – SEGUNDA SELECCIÓN",
     "precio": "$35.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-battle-deck-gengar-ex-diancie-ex-espanol"
   },
@@ -948,7 +948,7 @@
   "bigbang_8483472539717": {
     "nombre": "30th Celebration Binder Collection INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$42.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-binder-collection-ingles-segunda-seleccion"
   },
@@ -986,5 +986,19 @@
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/shrouded-fable-elite-trainer-box-ingles"
+  },
+  "bigbang_8475982790725": {
+    "nombre": "First Partner Illustration Collection (Q1 2026) ESPAÑOL",
+    "precio": "$19.990",
+    "disponible": false,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/first-partner-illustration-collection-q1-2026-espanol"
+  },
+  "bigbang_8475982659653": {
+    "nombre": "Mini Portfolio (Q1 2026) INGLÉS",
+    "precio": "$4.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/mini-portfolio-q1-2026-ingles"
   }
 }
