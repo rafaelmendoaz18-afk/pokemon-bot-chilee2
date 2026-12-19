@@ -289,7 +289,7 @@
   },
   "bigbang_8358156828741": {
     "nombre": "Chaos Rising Build & Battle Box INGLÉS",
-    "precio": "$19.990",
+    "precio": "$22.490",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-build-battle-box-ingles"
@@ -597,7 +597,7 @@
   },
   "bigbang_8415986221125": {
     "nombre": "Pitch Black Checklane Blister INGLÉS",
-    "precio": "$5.990",
+    "precio": "$4.490",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-checklane-blister-ingles"
@@ -605,7 +605,7 @@
   "bigbang_8415986188357": {
     "nombre": "Pitch Black Sleeved Booster ESPAÑOL",
     "precio": "$5.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-sleeved-booster-espanol"
   },
@@ -723,7 +723,7 @@
   },
   "bigbang_8439153950789": {
     "nombre": "Delta Reign Checklane Blister INGLÉS",
-    "precio": "$5.990",
+    "precio": "$7.190",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/delta-reign-checklane-blister-ingles"
