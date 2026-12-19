@@ -1049,5 +1049,40 @@
     "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-elite-trainer-box-ingles-672821999.html"
+  },
+  "bigbang_8558804697157": {
+    "nombre": "30th Celebration ex Tin INGLÉS",
+    "precio": "$32.390",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-ex-tin-ingles"
+  },
+  "bigbang_8558804664389": {
+    "nombre": "Mega Forces Tin (Q3 2026) INGLÉS",
+    "precio": "$29.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/mega-forces-tin-q3-2026-ingles"
+  },
+  "bigbang_8558804140101": {
+    "nombre": "30th Celebration Figure Collection ESPAÑOL",
+    "precio": "$44.090",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-figure-collection-espanol"
+  },
+  "bigbang_8558804107333": {
+    "nombre": "30th Celebration Ditto Premium Collection ESPAÑOL",
+    "precio": "$57.590",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-ditto-premium-collection-espanol"
+  },
+  "bigbang_8558804074565": {
+    "nombre": "30th Celebration Ultra Premium Collection ESPAÑOL (Día o Noche)",
+    "precio": "$251.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-espanol"
   }
 }
