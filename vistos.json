@@ -632,8 +632,8 @@
   },
   "bigbang_8420798857285": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL",
-    "precio": "$79.990",
-    "disponible": false,
+    "precio": "$70.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol"
   },
@@ -1091,5 +1091,12 @@
     "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-booster-bundle-espanol-672815999.html"
+  },
+  "bigbang_8569499353157": {
+    "nombre": "30th Celebration Elite Trainer Box INGLÉS – SEGUNDA SELECCIÓN",
+    "precio": "$79.000",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles-segunda-seleccion"
   }
 }
