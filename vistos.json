@@ -472,21 +472,21 @@
   "paris_518868999": {
     "nombre": "Juego De Cartas Pokemon Pitch Black Trainer Box English",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-pitch-black-trainer-box-english-518868999.html"
   },
   "paris_518852999": {
     "nombre": "Juego De Cartas Pokemon Mega Greninja Ex Premium English",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-mega-greninja-ex-premium-english-518852999.html"
   },
   "paris_518870999": {
     "nombre": "Juego De Cartas Pokemon Pitch Black Trainer Box Espanol",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-pitch-black-trainer-box-espanol-518870999.html"
   },
@@ -500,7 +500,7 @@
   "paris_574897999": {
     "nombre": "Juego de Cartas Pokémon 30Th Elite Trainer Box English",
     "precio": "$79.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-30th-elite-trainer-box-english-574897999.html"
   },
@@ -549,14 +549,14 @@
   "paris_574907999": {
     "nombre": "Juego De Cartas Pokemon 30Th Celebration Binder English",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-30th-celebration-binder-english-574907999.html"
   },
   "paris_574909999": {
     "nombre": "Juego De Cartas Pokemon 30Th Celebration Binder Espanol",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-30th-celebration-binder-espanol-574909999.html"
   },
@@ -1004,49 +1004,49 @@
   "paris_672810999": {
     "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta 3 Pack Blister Espanol",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-3-pack-blister-espanol-672810999.html"
   },
   "paris_574943999": {
     "nombre": "Juego De Cartas Pokemon Tcg 30Th Celebration Tin Day Sylveon Ex Ingles",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-tcg-30th-celebration-tin-day-sylveon-ex-ingles-574943999.html"
   },
   "paris_574945999": {
     "nombre": "Juego De Cartas Pokemon Tcg 30Th Celebration Tin Night Greninja Ex Ingles",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-tcg-30th-celebration-tin-night-greninja-ex-ingles-574945999.html"
   },
   "paris_672830999": {
     "nombre": "Juego De Cartas Pokemon Tcg Megaevolucion Dominio Delta Build And Battle Box Ingles",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-tcg-megaevolucion-dominio-delta-build-and-battle-box-ingles-672830999.html"
   },
   "paris_672808999": {
     "nombre": "Juego De Cartas Pokemon Delta Reign 3 Pack B",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-delta-reign-3-pack-b-672808999.html"
   },
   "paris_672814999": {
     "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta Booster Bundle Ingles",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-booster-bundle-ingles-672814999.html"
   },
   "paris_672821999": {
     "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta Elite Trainer Box Ingles",
     "precio": "Ver en Paris",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-elite-trainer-box-ingles-672821999.html"
   },
@@ -1084,5 +1084,12 @@
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-espanol"
+  },
+  "paris_672815999": {
+    "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta Booster Bundle Espanol",
+    "precio": "Ver en Paris",
+    "disponible": true,
+    "tienda": "Paris (Directo)",
+    "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-booster-bundle-espanol-672815999.html"
   }
 }
