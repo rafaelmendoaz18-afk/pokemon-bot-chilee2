@@ -1053,7 +1053,7 @@
   "bigbang_8558804697157": {
     "nombre": "30th Celebration ex Tin INGLÉS",
     "precio": "$32.390",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ex-tin-ingles"
   },
@@ -1095,7 +1095,7 @@
   "bigbang_8569499353157": {
     "nombre": "30th Celebration Elite Trainer Box INGLÉS – SEGUNDA SELECCIÓN",
     "precio": "$79.000",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles-segunda-seleccion"
   }
