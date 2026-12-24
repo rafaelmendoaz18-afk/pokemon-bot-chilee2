@@ -60,7 +60,7 @@
     "precio": "$34.990"
   },
   "bigbang_8278827565125": {
-    "disponible": false,
+    "disponible": true,
     "precio": "$21.000"
   },
   "bigbang_8278834905157": {
@@ -68,7 +68,7 @@
     "precio": "$31.990"
   },
   "bigbang_8278845587525": {
-    "disponible": false,
+    "disponible": true,
     "precio": "$28.990"
   },
   "bigbang_8278882189381": {
@@ -100,8 +100,8 @@
   },
   "bigbang_8358158893125": {
     "nombre": "Team Rocket's Mewtwo ex League Battle Deck ESPAÑOL",
-    "precio": "$23.790",
-    "disponible": false,
+    "precio": "$40.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/team-rockets-mewtwo-ex-league-battle-deck-espanol"
   },
@@ -121,8 +121,8 @@
   },
   "bigbang_8358158827589": {
     "nombre": "Destined Rivals Booster INGLÉS",
-    "precio": "$5.690",
-    "disponible": false,
+    "precio": "$6.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/destined-rivals-booster-ingles"
   },
@@ -136,7 +136,7 @@
   "bigbang_8358158729285": {
     "nombre": "First Partner Illustration Collection Series 3 (Q3 2026) INGLÉS",
     "precio": "$24.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/first-partner-illustration-collection-series-3-q3-2026-ingles"
   },
@@ -163,8 +163,8 @@
   },
   "bigbang_8358158336069": {
     "nombre": "Poké Ball Tin (Q4 2025) ESPAÑOL",
-    "precio": "$14.290",
-    "disponible": false,
+    "precio": "$18.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/poke-ball-tin-q4-2025-espanol"
   },
@@ -346,7 +346,7 @@
   "bigbang_8358156238917": {
     "nombre": "Lumiose City Mini Tin INGLÉS",
     "precio": "$12.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/lumiose-city-mini-tin-ingles"
   },
@@ -507,7 +507,7 @@
   "bigbang_8358155911237": {
     "nombre": "30th Celebration Elite Trainer Box INGLÉS",
     "precio": "$99.000",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles"
   },
@@ -528,14 +528,14 @@
   "bigbang_8413113385029": {
     "nombre": "Prismatic Evolutions - Super Premium Collection INGLÉS",
     "precio": "$174.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/prismatic-evolutions-super-premium-collection-ingles"
   },
   "bigbang_8413085335621": {
     "nombre": "Trainer's Toolkit (2025) INGLÉS",
     "precio": "$26.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/trainers-toolkit-2025-ingles"
   },
@@ -605,7 +605,7 @@
   "bigbang_8415986188357": {
     "nombre": "Pitch Black Sleeved Booster ESPAÑOL",
     "precio": "$5.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-sleeved-booster-espanol"
   },
@@ -633,14 +633,14 @@
   "bigbang_8420798857285": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL",
     "precio": "$70.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol"
   },
   "bigbang_8434023432261": {
     "nombre": "SV10.5 Black Bolt & White Flare - Unova Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv10-5-black-bolt-white-flare-unova-poster-collection-ingles"
   },
@@ -688,8 +688,8 @@
   },
   "bigbang_7793243324485": {
     "nombre": "SV 10.5 Black Bolt - Tech Sticker Collection ESPAÑOL",
-    "precio": "$16.190",
-    "disponible": false,
+    "precio": "$18.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv-10-5-black-bolt-tech-sticker-collection-espanol"
   },
@@ -738,7 +738,7 @@
   "bigbang_8439152803909": {
     "nombre": "Delta Reign Booster INGLÉS",
     "precio": "$5.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/delta-reign-booster-ingles"
   },
@@ -751,15 +751,15 @@
   },
   "bigbang_8451527639109": {
     "nombre": "Journey Together Sleeved Booster ESPAÑOL",
-    "precio": "$3.290",
-    "disponible": false,
+    "precio": "$5.990",
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/journey-together-sleeved-booster-espanol"
   },
   "bigbang_8452600627269": {
     "nombre": "Mega Latias ex Box ESPAÑOL",
     "precio": "$19.000",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-latias-ex-box-espanol"
   },
@@ -843,7 +843,7 @@
   "bigbang_8452332224581": {
     "nombre": "Delta Reign Sleeved Booster INGLÉS",
     "precio": "$5.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/delta-reign-sleeved-booster-ingles"
   },
@@ -857,14 +857,14 @@
   "bigbang_8413502898245": {
     "nombre": "30th Celebration Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-poster-collection-ingles"
   },
   "bigbang_8358155976773": {
     "nombre": "30th Celebration Poster Collection ESPAÑOL",
     "precio": "$26.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-poster-collection-espanol"
   },
@@ -969,7 +969,7 @@
   "bigbang_8475982692421": {
     "nombre": "ME01 Mini Portfolio (Q3 2025) INGLÉS",
     "precio": "$4.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/me01-mini-portfolio-q3-2025-ingles"
   },
@@ -1053,7 +1053,7 @@
   "bigbang_8558804697157": {
     "nombre": "30th Celebration ex Tin INGLÉS",
     "precio": "$35.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ex-tin-ingles"
   },
@@ -1098,5 +1098,19 @@
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles-segunda-seleccion"
+  },
+  "bigbang_8582052905029": {
+    "nombre": "Perfect Order Elite Trainer Box ESPAÑOL",
+    "precio": "$69.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/perfect-order-elite-trainer-box-espanol"
+  },
+  "bigbang_7793205116997": {
+    "nombre": "SV10 Destined Rivals - Build & Battle Box ESPAÑOL",
+    "precio": "$39.990",
+    "disponible": true,
+    "tienda": "Big Bang Copag",
+    "url": "https://bigbang.cl/products/sv10-destined-rivals-build-battle-box-espanol"
   }
 }
