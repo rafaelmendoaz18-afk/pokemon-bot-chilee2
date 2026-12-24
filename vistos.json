@@ -640,7 +640,7 @@
   "bigbang_8434023432261": {
     "nombre": "SV10.5 Black Bolt & White Flare - Unova Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv10-5-black-bolt-white-flare-unova-poster-collection-ingles"
   },
@@ -689,7 +689,7 @@
   "bigbang_7793243324485": {
     "nombre": "SV 10.5 Black Bolt - Tech Sticker Collection ESPAÑOL",
     "precio": "$18.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv-10-5-black-bolt-tech-sticker-collection-espanol"
   },
@@ -1053,7 +1053,7 @@
   "bigbang_8558804697157": {
     "nombre": "30th Celebration ex Tin INGLÉS",
     "precio": "$35.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ex-tin-ingles"
   },
