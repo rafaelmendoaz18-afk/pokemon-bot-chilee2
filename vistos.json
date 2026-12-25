@@ -346,7 +346,7 @@
   "bigbang_8358156238917": {
     "nombre": "Lumiose City Mini Tin INGLÉS",
     "precio": "$12.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/lumiose-city-mini-tin-ingles"
   },
@@ -633,7 +633,7 @@
   "bigbang_8420798857285": {
     "nombre": "30th Celebration Elite Trainer Box ESPAÑOL",
     "precio": "$70.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-espanol"
   },
