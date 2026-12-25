@@ -367,7 +367,7 @@
   "bigbang_8358157320261": {
     "nombre": "Chaos Rising Sleeved Booster INGLÉS",
     "precio": "$5.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-sleeved-booster-ingles"
   },
@@ -640,7 +640,7 @@
   "bigbang_8434023432261": {
     "nombre": "SV10.5 Black Bolt & White Flare - Unova Poster Collection INGLÉS",
     "precio": "$26.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/sv10-5-black-bolt-white-flare-unova-poster-collection-ingles"
   },
@@ -1053,7 +1053,7 @@
   "bigbang_8558804697157": {
     "nombre": "30th Celebration ex Tin INGLÉS",
     "precio": "$35.990",
-    "disponible": false,
+    "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ex-tin-ingles"
   },
