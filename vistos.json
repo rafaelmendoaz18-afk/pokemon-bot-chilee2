@@ -507,7 +507,7 @@
   "bigbang_8358155911237": {
     "nombre": "30th Celebration Elite Trainer Box INGLÉS",
     "precio": "$99.000",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-elite-trainer-box-ingles"
   },
@@ -696,7 +696,7 @@
   "bigbang_7793149149253": {
     "nombre": "2° Selección Slashing Legends Tin INGLÉS",
     "precio": "$31.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/slashing-legends-tin-ingles"
   },
@@ -1080,7 +1080,7 @@
   },
   "bigbang_8558804074565": {
     "nombre": "30th Celebration Ultra Premium Collection ESPAÑOL (Día o Noche)",
-    "precio": "$240.000",
+    "precio": "$279.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/30th-celebration-ultra-premium-collection-espanol"
