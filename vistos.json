@@ -33,7 +33,7 @@
   },
   "bigbang_7883831345221": {
     "disponible": true,
-    "precio": "$40.990"
+    "precio": "$55.990"
   },
   "bigbang_7978848124997": {
     "disponible": false,
@@ -45,7 +45,7 @@
   },
   "bigbang_8237175996485": {
     "disponible": true,
-    "precio": "$38.990"
+    "precio": "$51.990"
   },
   "bigbang_8237193887813": {
     "disponible": false,
@@ -60,7 +60,7 @@
     "precio": "$34.990"
   },
   "bigbang_8278827565125": {
-    "disponible": true,
+    "disponible": false,
     "precio": "$21.000"
   },
   "bigbang_8278834905157": {
@@ -69,7 +69,7 @@
   },
   "bigbang_8278845587525": {
     "disponible": true,
-    "precio": "$22.990"
+    "precio": "$31.990"
   },
   "bigbang_8278882189381": {
     "disponible": false,
@@ -85,7 +85,7 @@
   },
   "bigbang_8279182835781": {
     "disponible": true,
-    "precio": "$24.990"
+    "precio": "$36.990"
   },
   "bigbang_8279187456069": {
     "disponible": false,
@@ -177,7 +177,7 @@
   },
   "bigbang_8358158237765": {
     "nombre": "Mega Lucario ex League Battle Deck ESPAÑOL",
-    "precio": "$22.990",
+    "precio": "$41.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-espanol"
@@ -226,42 +226,42 @@
   },
   "bigbang_8358157746245": {
     "nombre": "Pitch Black Elite Trainer Box INGLÉS",
-    "precio": "$54.990",
+    "precio": "$69.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-elite-trainer-box-ingles"
   },
   "bigbang_8358157680709": {
     "nombre": "Pitch Black Build & Battle Box INGLÉS",
-    "precio": "$21.990",
+    "precio": "$29.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-build-battle-box-ingles"
   },
   "bigbang_8358157647941": {
     "nombre": "Pitch Black Booster Bundle ESPAÑOL",
-    "precio": "$25.990",
+    "precio": "$37.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-booster-bundle-espanol"
   },
   "bigbang_8358157615173": {
     "nombre": "Pitch Black 3-Pack Blister INGLÉS",
-    "precio": "$12.990",
+    "precio": "$18.990",
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-3-pack-blister-ingles"
   },
   "bigbang_8358157582405": {
     "nombre": "Pitch Black 3-Pack Blister ESPAÑOL",
-    "precio": "$12.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-3-pack-blister-espanol"
   },
   "bigbang_8358157254725": {
     "nombre": "Chaos Rising Elite Trainer Box INGLÉS",
-    "precio": "$54.990",
+    "precio": "$69.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-elite-trainer-box-ingles"
@@ -275,21 +275,21 @@
   },
   "bigbang_8358157123653": {
     "nombre": "Chaos Rising 3-Pack Blister INGLÉS",
-    "precio": "$13.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-3-pack-blister-ingles"
   },
   "bigbang_8358157090885": {
     "nombre": "Chaos Rising 3-Pack Blister ESPAÑOL",
-    "precio": "$13.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-3-pack-blister-espanol"
   },
   "bigbang_8358156828741": {
     "nombre": "Chaos Rising Build & Battle Box INGLÉS",
-    "precio": "$18.990",
+    "precio": "$29.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/chaos-rising-build-battle-box-ingles"
@@ -304,34 +304,34 @@
   "bigbang_8358156697669": {
     "nombre": "Perfect Order Booster INGLÉS",
     "precio": "$5.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-booster-ingles"
   },
   "bigbang_8358156632133": {
     "nombre": "Perfect Order Booster Bundle ESPAÑOL",
-    "precio": "$18.990",
+    "precio": "$36.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-booster-bundle-espanol"
   },
   "bigbang_8358156599365": {
     "nombre": "Perfect Order 3-Pack Blister INGLÉS",
-    "precio": "$12.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-3-pack-blister-ingles"
   },
   "bigbang_8358156337221": {
     "nombre": "Perfect Order 3-Pack Blister ESPAÑOL",
-    "precio": "$11.990",
+    "precio": "$18.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-3-pack-blister-espanol"
   },
   "bigbang_8358156304453": {
     "nombre": "Perfect Order Build & Battle Box INGLÉS",
-    "precio": "$20.990",
+    "precio": "$29.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-build-battle-box-ingles"
@@ -472,21 +472,21 @@
   "paris_518868999": {
     "nombre": "Juego De Cartas Pokemon Pitch Black Trainer Box English",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-pitch-black-trainer-box-english-518868999.html"
   },
   "paris_518852999": {
     "nombre": "Juego De Cartas Pokemon Mega Greninja Ex Premium English",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-mega-greninja-ex-premium-english-518852999.html"
   },
   "paris_518870999": {
     "nombre": "Juego De Cartas Pokemon Pitch Black Trainer Box Espanol",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-pitch-black-trainer-box-espanol-518870999.html"
   },
@@ -500,7 +500,7 @@
   "paris_574897999": {
     "nombre": "Juego de Cartas Pokémon 30Th Elite Trainer Box English",
     "precio": "$79.990",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-30th-elite-trainer-box-english-574897999.html"
   },
@@ -549,14 +549,14 @@
   "paris_574907999": {
     "nombre": "Juego De Cartas Pokemon 30Th Celebration Binder English",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-30th-celebration-binder-english-574907999.html"
   },
   "paris_574909999": {
     "nombre": "Juego De Cartas Pokemon 30Th Celebration Binder Espanol",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-30th-celebration-binder-espanol-574909999.html"
   },
@@ -590,14 +590,14 @@
   },
   "bigbang_8415986253893": {
     "nombre": "Pitch Black Elite Trainer Box ESPAÑOL",
-    "precio": "$42.990",
+    "precio": "$65.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-elite-trainer-box-espanol"
   },
   "bigbang_8415986221125": {
     "nombre": "Pitch Black Checklane Blister INGLÉS",
-    "precio": "$6.990",
+    "precio": "$8.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/pitch-black-checklane-blister-ingles"
@@ -611,7 +611,7 @@
   },
   "bigbang_8415986155589": {
     "nombre": "Mega Lucario ex League Battle Deck INGLÉS",
-    "precio": "$22.990",
+    "precio": "$41.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/mega-lucario-ex-league-battle-deck-ingles"
@@ -912,7 +912,7 @@
   },
   "bigbang_8475984429125": {
     "nombre": "Team Rocket's Mewtwo ex League Battle Deck INGLÉS",
-    "precio": "$32.990",
+    "precio": "$40.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/team-rockets-mewtwo-ex-league-battle-deck-ingles"
@@ -961,7 +961,7 @@
   },
   "bigbang_8475982757957": {
     "nombre": "First Partner Illustration Collection (Q2 2026) INGLÉS",
-    "precio": "$19.990",
+    "precio": "$31.990",
     "disponible": false,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/first-partner-illustration-collection-q2-2026-ingles"
@@ -1004,49 +1004,49 @@
   "paris_672810999": {
     "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta 3 Pack Blister Espanol",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-3-pack-blister-espanol-672810999.html"
   },
   "paris_574943999": {
     "nombre": "Juego De Cartas Pokemon Tcg 30Th Celebration Tin Day Sylveon Ex Ingles",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-tcg-30th-celebration-tin-day-sylveon-ex-ingles-574943999.html"
   },
   "paris_574945999": {
     "nombre": "Juego De Cartas Pokemon Tcg 30Th Celebration Tin Night Greninja Ex Ingles",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-tcg-30th-celebration-tin-night-greninja-ex-ingles-574945999.html"
   },
   "paris_672830999": {
     "nombre": "Juego De Cartas Pokemon Tcg Megaevolucion Dominio Delta Build And Battle Box Ingles",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-tcg-megaevolucion-dominio-delta-build-and-battle-box-ingles-672830999.html"
   },
   "paris_672808999": {
     "nombre": "Juego De Cartas Pokemon Delta Reign 3 Pack B",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-delta-reign-3-pack-b-672808999.html"
   },
   "paris_672814999": {
     "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta Booster Bundle Ingles",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-booster-bundle-ingles-672814999.html"
   },
   "paris_672821999": {
     "nombre": "Juego De Cartas Pokemon Megaevolucion Dominio Delta Elite Trainer Box Ingles",
     "precio": "Ver en Paris",
-    "disponible": true,
+    "disponible": false,
     "tienda": "Paris (Directo)",
     "url": "https://www.paris.cl/juego-de-cartas-pokemon-megaevolucion-dominio-delta-elite-trainer-box-ingles-672821999.html"
   },
@@ -1101,7 +1101,7 @@
   },
   "bigbang_8582052905029": {
     "nombre": "Perfect Order Elite Trainer Box ESPAÑOL",
-    "precio": "$45.000",
+    "precio": "$69.990",
     "disponible": true,
     "tienda": "Big Bang Copag",
     "url": "https://bigbang.cl/products/perfect-order-elite-trainer-box-espanol"
